@@ -8,7 +8,8 @@
   --primary: oklch(0.4832 0.1678 280.9358);
   --primary-foreground: oklch(1 0 0);
 
-  --secondary: oklch(0.6755 0.146 69.8956);
+  /* Darkened from L 0.6755 so white text on it, and it as text on the background, both reach WCAG AA (4.5:1) */
+  --secondary: oklch(0.55 0.146 69.8956);
   --secondary-foreground: oklch(1 0 0);
 
   --muted: oklch(0.9551 0 0);
@@ -111,7 +112,9 @@ h2 {
   line-height: 1.05;
 }
 
-h3 {
+/* For a heading that must be an h2 to keep the outline in order, but should look like an h3 */
+h3,
+.heading-small {
   font-size: 1.5rem;
   line-height: 1.2;
 }
@@ -994,6 +997,7 @@ h5 {
   background-color: var(--primary);
 }
 
+.visit-hours h2,
 .visit-hours h3,
 .visit-hours dt,
 .visit-hours dd {
@@ -1351,6 +1355,7 @@ h5 {
   background-color: var(--primary);
 }
 
+.contact-hero__card h2,
 .contact-hero__card h3,
 .contact-hero__card p {
   color: var(--primary-foreground);

@@ -17,7 +17,12 @@
   <body>
     <header class="site-header">
       <nav class="nav-mobile" aria-label="Mobile navigation">
-        <input type="checkbox" id="nav-toggle" class="nav-mobile__toggle" />
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-mobile__toggle"
+          aria-label="Toggle menu"
+        />
 
         <div class="nav-mobile__top">
           <a href="index.html" class="nav-mobile__logo">
@@ -27,7 +32,6 @@
           <label
             for="nav-toggle"
             class="nav-mobile__btn"
-            aria-label="Toggle menu"
           >
             <span class="nav-mobile__bar"></span>
             <span class="nav-mobile__bar"></span>
@@ -56,11 +60,7 @@
             </div>
           </div>
 
-          <label
-            class="nav-mobile__backdrop"
-            for="nav-toggle"
-            aria-label="Close menu"
-          ></label>
+          <label class="nav-mobile__backdrop" for="nav-toggle"></label>
         </div>
       </nav>
 
@@ -109,7 +109,7 @@
           />
 
           <div class="hero__card card">
-            <h3>Young Stars Club</h3>
+            <h2 class="heading-small">Young Stars Club</h2>
             <p>
               Join our Saturday club between 10:00 and 13:00 to explore and
               experiment with our team of experts.
