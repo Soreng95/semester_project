@@ -17,7 +17,12 @@
   <body>
     <header class="site-header">
       <nav class="nav-mobile" aria-label="Mobile navigation">
-        <input type="checkbox" id="nav-toggle" class="nav-mobile__toggle" />
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-mobile__toggle"
+          aria-label="Toggle menu"
+        />
 
         <div class="nav-mobile__top">
           <a href="../index.html" class="nav-mobile__logo">
@@ -27,7 +32,6 @@
           <label
             for="nav-toggle"
             class="nav-mobile__btn"
-            aria-label="Toggle menu"
           >
             <span class="nav-mobile__bar"></span>
             <span class="nav-mobile__bar"></span>
@@ -58,11 +62,7 @@
             </div>
           </div>
 
-          <label
-            class="nav-mobile__backdrop"
-            for="nav-toggle"
-            aria-label="Close menu"
-          ></label>
+          <label class="nav-mobile__backdrop" for="nav-toggle"></label>
         </div>
       </nav>
 
@@ -121,7 +121,7 @@
             <article class="visit-hours card">
               <div>
                 <p class="visit__label">Opening hours</p>
-                <h3>Come when curiosity strikes</h3>
+                <h2 class="heading-small">Come when curiosity strikes</h2>
               </div>
 
               <dl class="visit-hours__list">
